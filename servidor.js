@@ -10,6 +10,9 @@ let LISTARALUNOS = [{
 },
 {
     id: 2, nome: "Julia"
+},
+{
+    id: 3, nome: "Jansen"
 }]
 
 app.get("/", (req, res) => {
